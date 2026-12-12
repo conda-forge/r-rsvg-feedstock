@@ -3,7 +3,7 @@
 
 package:
   name: r-rsvg
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: rsvg_{{ version }}.tar.gz
@@ -13,7 +13,7 @@ source:
   sha256: 7e6ab0685c37fa2074f44fddcca407989c8bc15fdee2f319c317662b4d48c955
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/

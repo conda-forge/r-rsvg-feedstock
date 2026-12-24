@@ -46,6 +46,7 @@ requirements:
     - glib                         # [not win]
     - libiconv                     # [win]
     - librsvg                      # [not win]
+    - libxml2-devel                # [not win]
     - xorg-kbproto                 # [linux]
     - xorg-renderproto             # [linux]
     - xorg-xproto                  # [linux]

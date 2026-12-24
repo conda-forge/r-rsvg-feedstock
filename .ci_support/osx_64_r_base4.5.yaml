@@ -1,15 +1,13 @@
-MACOSX_DEPLOYMENT_TARGET:
-- '10.13'
 MACOSX_SDK_VERSION:
-- '10.13'
+- '11.0'
 c_compiler:
 - clang
 c_compiler_version:
-- '19'
+- '22'
 c_stdlib:
 - macosx_deployment_target
 c_stdlib_version:
-- '10.13'
+- '11.0'
 cairo:
 - '1'
 channel_sources:
@@ -17,13 +15,15 @@ channel_sources:
 channel_targets:
 - conda-forge main
 cran_mirror:
-- https://cran.r-project.org
+- https://cloud.r-project.org
 expat:
 - '2'
 glib:
 - '2'
 librsvg:
 - '2'
+libxml2_devel:
+- '2.15'
 macos_machine:
 - x86_64-apple-darwin13.4.0
 pin_run_as_build:

@@ -22,6 +22,8 @@ glib:
 - '2'
 librsvg:
 - '2'
+libxml2_devel:
+- '2.15'
 macos_machine:
 - arm64-apple-darwin20.0.0
 pin_run_as_build:
